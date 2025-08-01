@@ -1,0 +1,28 @@
+<p>child works!</p>
+<p>Parent message:{{ message }}</p>
+<button (click)="sendmessage()">Send Message</button>
+<br />
+<br />
+
+<button (click)="Sendmessage()">Send Message</button>
+<br />
+<br />
+
+<button (click)="SendanotherMessage()">Send Another Message</button>
+<h4>Object List 1</h4>
+<li>{{ users.id }}</li>
+<li>{{ users.name }}</li>
+<li>{{ users.email }}</li>
+<br />
+<br />
+<h4>Object List 2</h4>
+<li>{{ customers.id }}</li>
+<li>{{ customers.category }}</li>
+<li>{{ customers.product }}</li>
+<li>{{ customers.price }}</li>
+<hr />
+<app-subchild
+  [numberlist]="List1"
+  [flist]="Friendlist"
+  [cflist]="clgfriendlist"
+></app-subchild>

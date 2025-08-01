@@ -1,0 +1,24 @@
+<h2>This is Parent Class</h2>
+<p>message on parent class:{{ parentmessage }}</p>
+
+<p>My name on parent class:{{ Employeename }}</p>
+
+<p>My age on parent class:{{ Age }}</p>
+
+<p>message from child:{{ childmessage }}</p>
+
+<p>message from child:{{ studentmessagetoparent }}</p>
+<p>message from child:{{ Anothermessage }}</p>
+
+<hr />
+
+<app-child
+  [message]="parentmessage"
+  (msgforparent)="recieveMessage($event)"
+  (parentfromstudentsmsg)="Recievemessage($event)"
+  (newmsgforparent)="Recieveanothermessage($event)"
+  [users]="user"
+  [customers]="customer"
+></app-child>
+
+<router-outlet />
